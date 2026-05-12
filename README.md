@@ -238,4 +238,4 @@ Untuk pertanyaan atau bug report, hubungi tim developer KKN.
 
 ---
 
-*Dibuat untuk KKN Desa Sukamaju 2024*
+*Dibuat untuk KKN Desa wui 2026*
